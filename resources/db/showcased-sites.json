@@ -338,5 +338,19 @@
       "Localisation",
       "JS-Integration"
     ]
+  },
+  {
+    "issueNumber": 29,
+    "name": "Play Games 4 Fun",
+    "url": "https://playgames4.fun",
+    "imageUrl": "https://github.com/user-attachments/assets/451f5cea-9d1d-4316-865f-bfe6b652983f",
+    "description": "Free games that run in your browser.",
+    "siteType": "SSG",
+    "tags": [
+      "Complex UI",
+      "Kobweb",
+      "games",
+      "solitaire"
+    ]
   }
 ]
